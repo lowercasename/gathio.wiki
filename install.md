@@ -82,6 +82,6 @@ dual-stack by default...)
 
 It is now available on port 3000, and we can continue by setting up a reverse
 proxy, which allows us to make it available on another port, or from another
-server; and to enable TLS on the connection(see for example [Linode's guide on
+server; and to enable TLS on the connection (see for example [Linode's guide on
 the subject](https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/#configure-nginx))
 
