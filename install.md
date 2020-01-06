@@ -30,13 +30,15 @@ Let's copy the config files in place:
 ```
 $ sudo mv config/api-example.js config/api.js
 $ sudo mv config/database-example.js config/database.js
+$ sudo mv config/domain-example.js config/domain.js
 ```
 
-We can edit them if needed:
+We can edit them if needed. In particular, `domain.js` contains settings which will need to be adjusted to your local setup to successfully format emails.
 
 ```
 $ sudo $EDITOR config/api.js
 $ sudo $EDITOR config/database.js
+$ sudo $EDITOR config/domain.js
 ```
 
 Either way, we'll need to have MongoDB running:
