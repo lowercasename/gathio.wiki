@@ -1,0 +1,1 @@
+TODO: Add Fediverse instructions here. Start with Mastodon and Friendica, since those are thoroughly tested. Include both text/screenshots and also brief embedded videos.
