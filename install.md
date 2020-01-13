@@ -28,9 +28,9 @@ $ sudo npm install
 Let's copy the config files in place:
 
 ```
-$ sudo mv config/api-example.js config/api.js
-$ sudo mv config/database-example.js config/database.js
-$ sudo mv config/domain-example.js config/domain.js
+$ sudo cp config/api-example.js config/api.js
+$ sudo cp config/database-example.js config/database.js
+$ sudo cp config/domain-example.js config/domain.js
 ```
 
 We can edit them if needed. In particular, `domain.js` contains settings which will need to be adjusted to your local setup to successfully format emails.
