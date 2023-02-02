@@ -1,6 +1,6 @@
 ## Installation instructions
 
-[Node.js](https://nodejs.org/en/) v10.18.1 or greater is required to run Gathio.
+[Node.js](https://nodejs.org/en/) v16.16.0 or greater is required to run Gathio.
 
 ### Ubuntu
 
