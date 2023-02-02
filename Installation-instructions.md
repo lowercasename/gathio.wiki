@@ -1,8 +1,8 @@
-## Installation instructions
+## Prerequisites
 
 [Node.js](https://nodejs.org/en/) v16.16.0 or greater is required to run Gathio.
 
-### Ubuntu
+## Ubuntu
 
 Let's suppose we're installing on a fresh Ubuntu system.
 
@@ -88,4 +88,17 @@ It is now available on port 3000, and we can continue by setting up a reverse
 proxy, which allows us to make it available on another port, or from another
 server; and to enable TLS on the connection (see for example [Linode's guide on
 the subject](https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/#configure-nginx))
+
+## Docker
+
+The easiest way to run Gathio using Docker is by using the provided `docker-compose` configuration.
+Ensure that the `node_modules` folder does not exist in the `gathio` directory before starting up the
+Docker container.
+
+```
+cd gathio
+docker-compose up -d --build
+```
+
+Gathio should now be running on `http://localhost:3000`, and storing data in a Docker volume.
 
