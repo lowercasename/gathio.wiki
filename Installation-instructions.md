@@ -1,6 +1,6 @@
 ## Prerequisites
 
-[Node.js](https://nodejs.org/en/) v16.16.0 or greater is required to run Gathio.
+[Node.js](https://nodejs.org/en/) v18 or greater is required to run Gathio.
 
 ## Ubuntu
 
@@ -13,34 +13,31 @@ $ cd /srv/
 $ sudo git clone https://github.com/lowercasename/gathio/
 ```
 
-We'll need to install npm for this:
+We'll need to install [pnpm](https://pnpm.io/) for this:
 
 ```
-$ sudo apt update
-$ sudo apt install npm
+$ curl -fsSL https://get.pnpm.io/install.sh | sh -
 ```
 
-Now, we'll install the node dependencies:
+pnpm installation instructions for [other systems](https://pnpm.io/installation) are available.
+
+Now, we'll install the dependencies:
 
 ```
 $ cd gathio
-$ sudo npm install
+$ pnpm install
 ```
 
-Let's copy the config files in place:
+Let's copy the config file in place:
 
 ```
-$ sudo cp config/api-example.js config/api.js
-$ sudo cp config/database-example.js config/database.js
-$ sudo cp config/domain-example.js config/domain.js
+$ cp config/config.example.toml config/config.toml
 ```
 
-We can edit them if needed. In particular, `domain.js` contains settings which will need to be adjusted to your local setup to successfully format emails.
+We can edit this file if needed, as it contains settings which will need to be adjusted to your local setup to successfully format emails.
 
 ```
-$ sudo $EDITOR config/api.js
-$ sudo $EDITOR config/database.js
-$ sudo $EDITOR config/domain.js
+$ $EDITOR config/config.toml
 ```
 
 Either way, we'll need to have MongoDB running:
