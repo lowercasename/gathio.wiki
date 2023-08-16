@@ -1,0 +1,1 @@
+See https://github.com/lowercasename/gathio/wiki/Installation-instructions
