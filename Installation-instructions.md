@@ -26,6 +26,7 @@ Now, we'll install the dependencies:
 ```
 $ cd gathio
 $ pnpm install
+$ pnpm build
 ```
 
 Let's copy the config file in place:
@@ -58,7 +59,7 @@ $ sudo chown -R gathio:gathio /srv/gathio
 Next, we'll copy the systemd service and reload systemd
 
 ```
-$ sudo cp config/gathio.service /etc/systemd/system/
+$ sudo cp gathio.service /etc/systemd/system/
 $ sudo systemctl daemon-reload
 ```
 
