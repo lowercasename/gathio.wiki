@@ -1,3 +1,1 @@
-Welcome to the gathio wiki!
-
-Documentation will live here, but for now there's only [[Installation instructions]].
+All our documentation has moved to the [new documentation site](https://docs.gath.io).
